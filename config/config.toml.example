@@ -1,0 +1,16 @@
+# This is an outline, not a file to copy blindly.
+# Merge only the settings you understand into ~/.codex/config.toml.
+
+# Select the model and reasoning effort interactively when possible.
+# model = "<MODEL_AVAILABLE_TO_YOUR_ACCOUNT>"
+# model_reasoning_effort = "medium"
+
+# Trust only a repository you have manually inspected.
+# [projects."<ABSOLUTE_PATH_TO_THIS_REPOSITORY>"]
+# trust_level = "<CHOOSE_WITH_CODEX_PERMISSION_CONTROLS>"
+
+# Add MCP servers only after reviewing their operator, permissions, data policy,
+# authentication method, and tool surface. Never commit real headers or tokens.
+# [mcp_servers.example]
+# url = "<MCP_SERVER_URL>"
+# enabled = false

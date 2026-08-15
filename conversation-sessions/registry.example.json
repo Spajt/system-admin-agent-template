@@ -1,0 +1,7 @@
+{
+  "example-conversation-id": {
+    "date": "01-01-2030",
+    "startedAt": "2030-01-01T12:00:00Z",
+    "summary": "Generic, non-sensitive task summary"
+  }
+}
